@@ -1,0 +1,10 @@
+# MySQL / Database
+*.sql               
+.env                 
+
+# VS Code
+.vscode/             
+*.code-workspace     
+
+# OS generated files
+Thumbs.db            # Windows clutter
