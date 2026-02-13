@@ -1,10 +1,28 @@
-# MySQL / Database
-*.sql               
-.env                 
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
 
-# VS Code
-.vscode/             
-*.code-workspace     
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Data files (if not needed in repo)
+*.csv
+*.db
+*.sqlite3
+
+# IDE folders
+.vscode/
+.idea/
 
 # OS generated files
-Thumbs.db            # Windows clutter
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
