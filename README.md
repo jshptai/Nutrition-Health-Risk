@@ -2,6 +2,8 @@
 
 This project analyzes personal nutritional data to identify health risks. Using logged food data from **MyFitnessPal**, the system calculates a health risk score based on daily dietary habits and adherence to nutritional targets.
 
+This project identifies nutritional gaps and health risks by analyzing daily dietary intake against WHO/RDA guidelines
+
 It creates a distribution of calories, macros, and vitamins/minerals to establish a health risk profile using a custom mathematical threshold.
 
 ## Tech Stack
@@ -41,4 +43,6 @@ The project uses a custom equation to calculate an adherence score:
 
 3. **Run the analysis:**
    python main.py
+
+   
 
